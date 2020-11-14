@@ -43,7 +43,7 @@ A política de preços, como se subentende, pode ser complexa. Poderão haver di
 
 Pretende-se desenvolver um sistema para gerir dinamicamente toda a informação necessária e que permita gerir as reservas da empresa PortoFlats de acordo com os requisitos abaixo elencados.
 
-###``_****_`` Requisitos
+### Requisitos
 Pretende-se que os alunos proponham um conjunto de estruturas de dados dinâmicas (cf. arrays dinâmicos e listas ligadas) e respectivas funções de manipulação e interface com essas estruturas de modo a obterem uma solução que cumpra os requisitos funcionais abaixo indicados. As estruturas e funções associadas devem utilizar apontadores e estruturas dinâmicas para agregar e manipular os dados necessários. Deverão ser desenvolvidos, ainda, algoritmos de processamento, pesquisa e gestão da informação.
 
 A avaliação será baseada na utilização de testes funcionais, i.e., cada requisito proposto será sujeito a um conjunto de testes que avaliarão o cumprimento do mesmo. Na organização de ficheiros do projeto submetido, os testes deverão estar localizados na pasta test que será reservada apenas para esse efeito de acordo com as indicações dadas nas aulas. Os dados de entrada para cada teste poderão ser gerados aleatoriamente (dados random) ou com recurso a dados predefinidos (dados determinísticos). Não deverá ser desenvolvida interface interactiva com o utilizador (menus ou interface gráfica).
